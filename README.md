@@ -6,6 +6,14 @@ TypeScript (strict), `@modelcontextprotocol/sdk`, Zod schemas, one well-built
 tool (`search_docs`), and the two guards almost every tutorial skips:
 **path-traversal** and **prompt-injection**.
 
+## Try it on Glama
+
+[![MCP Server Starter (Lite) MCP server](https://glama.ai/mcp/servers/yunseokse0/mcp-server-starter-lite/badges/score.svg)](https://glama.ai/mcp/servers/yunseokse0/mcp-server-starter-lite)
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/yunseokse0/mcp-server-starter-lite).
+There you can browse the `search_docs` tool and its quality score, or test it online with
+[MCP Inspector](https://glama.ai/mcp/inspector) before you install anything.
+
 ```bash
 git clone https://github.com/yunseokse0/mcp-server-starter-lite.git
 cd mcp-server-starter-lite
