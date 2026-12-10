@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-starter-lite": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/mcp-server-starter-lite/dist/index.js"],
+      "env": {
+        "DOCS_DIR": "/ABSOLUTE/PATH/TO/mcp-server-starter-lite/data/docs"
+      }
+    }
+  }
+}
